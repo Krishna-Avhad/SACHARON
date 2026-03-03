@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajibola — UI/UX Portfolio</title>
+  <meta name="description" content="Ajibola Adewole-Oyebokun UI/UX Design Portfolio: Showcasing Creative 3D and User Experiences to bring depth to the web." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Editorial+New:ital,wght@0,400;0,700;1,400&family=Neue+Montreal:wght@300;400;500&family=Fragment+Mono&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <div class="loader-text">
+        <span class="loader-name">AJIBOLA</span>
+        <span class="loader-percent" id="loader-percent">0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <a href="#" class="nav-logo-link">AJB</a>
+    </div>
+    <div class="nav-center">
+      <span class="nav-tagline">UI/UX + 3D DESIGN</span>
+    </div>
+    <div class="nav-right">
+      <a href="#projects" class="nav-link">Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <div class="nav-status">
+        <span class="status-dot"></span>
+        <span class="status-text">Available for work</span>
+      </div>
+    </div>
+    <button class="nav-menu-btn" id="menu-btn" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-inner">
+      <a href="#projects" class="mobile-link" data-close>Work</a>
+      <a href="#about" class="mobile-link" data-close>About</a>
+      <a href="#contact" class="mobile-link" data-close>Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-line"></span>
+        <span>PORTFOLIO 2026</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-row">
+          <em>Digital</em>
+        </span>
+        <span class="hero-title-row">
+          Craft &amp;
+        </span>
+        <span class="hero-title-row">
+          <em>Depth</em>
+        </span>
+      </h1>
+      <div class="hero-desc-wrap">
+        <p class="hero-desc">
+          UI/UX Designer blending immersive 3D<br />
+          experiences with refined interaction design.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">View Work <span class="btn-arrow">↗</span></a>
+          <a href="#about" class="btn btn-ghost">About Me</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+    <div class="hero-marquee-wrap">
+      <div class="hero-marquee">
+        <span>3D WEB · INTERACTION DESIGN · FIGMA · FRAMER · WEBGL · UX STRATEGY · MOTION · CREATIVE DIRECTION</span>
+        <span>3D WEB · INTERACTION DESIGN · FIGMA · FRAMER · WEBGL · UX STRATEGY · MOTION · CREATIVE DIRECTION</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-label">SELECTED WORK</span>
+      <h2 class="section-title">Projects</h2>
+    </div>
+
+    <!-- Project 1: Tesla -->
+    <article class="project-item project-featured" data-index="01">
+      <a href="#" class="project-link">
+        <div class="project-image-wrap">
+          <div class="project-image-inner">
+            <img src="assets/project_tesla.png" alt="Tesla 3D Web Experience" class="project-img" loading="lazy" />
+            <div class="project-overlay"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-number">01</span>
+            <span class="project-category">3D Web</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-title">Tesla</h3>
+          <p class="project-desc">An immersive 3D web experience exploring Tesla's Model lineup through interactive real-time rendering and cinematic camera paths.</p>
+          <div class="project-tags">
+            <span class="tag">Three.js</span>
+            <span class="tag">GSAP</span>
+            <span class="tag">WebGL</span>
+          </div>
+          <span class="project-cta">View Project <span class="cta-arrow">→</span></span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Project 2: Chrome -->
+    <article class="project-item project-right" data-index="02">
+      <a href="#" class="project-link">
+        <div class="project-image-wrap">
+          <div class="project-image-inner">
+            <img src="assets/project_chrome.png" alt="Chrome Concept Design" class="project-img" loading="lazy" />
+            <div class="project-overlay"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-number">02</span>
+            <span class="project-category">3D Web</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-title">Chrome</h3>
+          <p class="project-desc">A holographic reimagining of Google Chrome's visual identity — showcasing iridescent materials, depth-of-field, and real-time 3D UI concepts.</p>
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Spline</span>
+            <span class="tag">Motion</span>
+          </div>
+          <span class="project-cta">View Project <span class="cta-arrow">→</span></span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Project 3: Remora -->
+    <article class="project-item" data-index="03">
+      <a href="#" class="project-link">
+        <div class="project-image-wrap">
+          <div class="project-image-inner">
+            <img src="assets/project_remora.png" alt="Remora App Design" class="project-img" loading="lazy" />
+            <div class="project-overlay"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-number">03</span>
+            <span class="project-category">Vibe Design</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3 class="project-title">Remora</h3>
+          <p class="project-desc">A deep-sea inspired mobile application with atmospheric UI, bioluminescent color palette, and fluid micro-interactions throughout the onboarding flow.</p>
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Prototyping</span>
+            <span class="tag">UX Research</span>
+          </div>
+          <span class="project-cta">View Project <span class="cta-arrow">→</span></span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Project 4: Outpost -->
+    <article class="project-item project-right" data-index="04">
+      <a href="#" class="project-link">
+        <div class="project-image-wrap">
+          <div class="project-image-inner project-outpost-bg">
+            <div class="project-overlay"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-number">04</span>
+            <span class="project-category">Vibe Design</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3 class="project-title">Outpost</h3>
+          <p class="project-desc">A sci-fi flavored SaaS platform with editorial layout, warm amber lighting, and an architecture that scales from exploration to conversion.</p>
+          <div class="project-tags">
+            <span class="tag">Framer</span>
+            <span class="tag">Brand Design</span>
+            <span class="tag">UI System</span>
+          </div>
+          <span class="project-cta">View Project <span class="cta-arrow">→</span></span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Project 5: Lil Garden -->
+    <article class="project-item" data-index="05">
+      <a href="#" class="project-link">
+        <div class="project-image-wrap">
+          <div class="project-image-inner">
+            <img src="assets/project_garden.png" alt="Lil Garden 3D Web" class="project-img" loading="lazy" />
+            <div class="project-overlay"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-number">05</span>
+            <span class="project-category">3D Web</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3 class="project-title">Lil Garden</h3>
+          <p class="project-desc">A charming low-poly 3D world built with Three.js, featuring an interactive miniature garden environment with playful hover-based camera drift.</p>
+          <div class="project-tags">
+            <span class="tag">Three.js</span>
+            <span class="tag">GLSL</span>
+            <span class="tag">Animation</span>
+          </div>
+          <span class="project-cta">View Project <span class="cta-arrow">→</span></span>
+        </div>
+      </a>
+    </article>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <span class="section-label">ABOUT</span>
+        <h2 class="about-title">
+          Ajibola<br /><em>Adewole-<br />Oyebokun</em>
+        </h2>
+        <div class="about-portrait">
+          <div class="portrait-frame">
+            <div class="portrait-placeholder">AJB</div>
+          </div>
+          <div class="portrait-badge">
+            <span>UI/UX</span>
+            <span>&amp;</span>
+            <span>3D Design</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="about-body">
+          I'm a UI/UX designer with a passion for creating immersive digital experiences 
+          that sit at the crossroads of <em>game design</em>, <em>editorial art direction</em>, 
+          and <em>interactive technology</em>.
+        </p>
+        <p class="about-body">
+          My work draws from cinema, magazines, and gaming — translating those visual languages 
+          into web experiences with minimal layouts, bold typography, and rich 3D depth.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">05+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">30+</span>
+            <span class="stat-label">Projects Delivered</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">12+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+        </div>
+        <div class="about-skills">
+          <span class="section-label" style="margin-bottom:1rem;display:block;">TOOLS &amp; SKILLS</span>
+          <div class="skills-grid">
+            <span class="skill-item">Figma</span>
+            <span class="skill-item">Three.js</span>
+            <span class="skill-item">Framer</span>
+            <span class="skill-item">Spline</span>
+            <span class="skill-item">GSAP</span>
+            <span class="skill-item">WebGL</span>
+            <span class="skill-item">Blender</span>
+            <span class="skill-item">GLSL</span>
+            <span class="skill-item">UX Research</span>
+            <span class="skill-item">Motion Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee Banner -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>DESIGN · INTERACTION · 3D · MOTION · CRAFT · DEPTH · MINIMAL · IMMERSIVE ·&nbsp;</span>
+        <span>DESIGN · INTERACTION · 3D · MOTION · CRAFT · DEPTH · MINIMAL · IMMERSIVE ·&nbsp;</span>
+        <span>DESIGN · INTERACTION · 3D · MOTION · CRAFT · DEPTH · MINIMAL · IMMERSIVE ·&nbsp;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-header">
+        <span class="section-label">GET IN TOUCH</span>
+        <h2 class="contact-title">
+          Let's build<br /><em>something</em><br />incredible.
+        </h2>
+      </div>
+      <div class="contact-body">
+        <p class="contact-desc">
+          Open to full-time roles, freelance projects, and creative collaborations. 
+          If you have an idea worth bringing to life, I'd love to hear about it.
+        </p>
+        <a href="mailto:hello@ajibolaa-o.com" class="contact-email">
+          hello@ajibolaa-o.com
+          <span class="email-arrow">↗</span>
+        </a>
+        <div class="contact-links">
+          <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link">Twitter</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
+          <a href="https://dribbble.com" target="_blank" rel="noopener" class="social-link">Dribbble</a>
+          <a href="https://read.cv" target="_blank" rel="noopener" class="social-link">Read.cv</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">AJB</span>
+      <span class="footer-copy">© 2026 Ajibola Adewole-Oyebokun</span>
+      <span class="footer-built">Built with craft &amp; intention</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
